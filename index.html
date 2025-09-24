@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SBI - Login</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="login-body">
+  <div class="login-container">
+    <h1>SBI Online Banking</h1>
+    <form class="login-form" action="dashboard.html" method="post">
+      <label for="username">Customer ID / Username</label>
+      <input type="text" id="username" name="username" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" required>
+
+      <button type="submit">Login</button>
+    </form>
+    <p class="footer-text">© 2025 State Bank of India</p>
+  </div>
+</body>
+</html>
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Login Page */
+.login-body {
+  background: #e6f0ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.login-container {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  width: 320px;
+  text-align: center;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.login-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.login-form button {
+  background-color: #003399;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.login-form button:hover {
+  background-color: #001a66;
+}
+
+.footer-text {
+  margin-top: 20px;
+  font-size: 12px;
+  color: gray;
+}
+
+/* Dashboard + Statement Styles */
+.dashboard-body {
+  background: #f4f6f8;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard-header {
+  background-color: #003399;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dashboard-header nav a {
+  margin-left: 20px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.dashboard-header nav a.active,
+.dashboard-header nav a:hover {
+  text-decoration: underline;
+}
+
+.logout-btn {
+  background: #ff4d4d;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+.dashboard-container {
+  padding: 30px;
+  flex: 1;
+}
+
+.account-summary,
+.quick-actions,
+.statement-table {
+  background: white;
+  padding: 20px;
+  border-radius: 6px;
+  margin-bottom: 30px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.quick-actions ul {
+  list-style-type: none;
+  padding: 10px;
+}
+
+.quick-actions li {
+  margin-bottom: 10px;
+}
+
+.quick-actions a {
+  color: #003399;
+  text-decoration: none;
+}
+
+.quick-actions a:hover {
+  text-decoration: underline;
+}
+
+.statement-table table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.statement-table th, .statement-table td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+}
+
+.dashboard-footer {
+  background: #003399;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}

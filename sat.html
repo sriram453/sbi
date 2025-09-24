@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SBI - Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dashboard-body">
+  <header class="dashboard-header">
+    <h2>Welcome, Customer</h2>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="statement.html">Bank Statement</a>
+      <a href="login.html" class="logout-btn">Logout</a>
+    </nav>
+  </header>
+
+  <div class="dashboard-container">
+    <section class="account-summary">
+      <h3>Account Summary</h3>
+      <p><strong>Account Number:</strong> 1234 5678 9012</p>
+      <p><strong>Account Type:</strong> Savings</p>
+      <p><strong>Balance:</strong> ? 85,000.00</p>
+    </section>
+
+    <section class="quick-actions">
+      <h3>Quick Actions</h3>
+      <ul>
+        <li><a href="statement.html">View Bank Statement</a></li>
+        <li><a href="#">Transfer Money</a></li>
+        <li><a href="#">Open Fixed Deposit</a></li>
+      </ul>
+    </section>
+  </div>
+
+  <footer class="dashboard-footer">
+    <p>© 2025 State Bank of India | Customer Care: 1800-123-456</p>
+  </footer>
+</body>
+</html>
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Login Page */
+.login-body {
+  background: #e6f0ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.login-container {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  width: 320px;
+  text-align: center;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.login-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.login-form button {
+  background-color: #003399;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.login-form button:hover {
+  background-color: #001a66;
+}
+
+.footer-text {
+  margin-top: 20px;
+  font-size: 12px;
+  color: gray;
+}
+
+/* Dashboard + Statement Styles */
+.dashboard-body {
+  background: #f4f6f8;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard-header {
+  background-color: #003399;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dashboard-header nav a {
+  margin-left: 20px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.dashboard-header nav a.active,
+.dashboard-header nav a:hover {
+  text-decoration: underline;
+}
+
+.logout-btn {
+  background: #ff4d4d;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+.dashboard-container {
+  padding: 30px;
+  flex: 1;
+}
+
+.account-summary,
+.quick-actions,
+.statement-table {
+  background: white;
+  padding: 20px;
+  border-radius: 6px;
+  margin-bottom: 30px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.quick-actions ul {
+  list-style-type: none;
+  padding: 10px;
+}
+
+.quick-actions li {
+  margin-bottom: 10px;
+}
+
+.quick-actions a {
+  color: #003399;
+  text-decoration: none;
+}
+
+.quick-actions a:hover {
+  text-decoration: underline;
+}
+
+.statement-table table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.statement-table th, .statement-table td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+}
+
+.dashboard-footer {
+  background: #003399;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
